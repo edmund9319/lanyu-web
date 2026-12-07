@@ -109,10 +109,10 @@ body {
 			<div id="status-notice"></div>
 		</div>
 
-		<script id="lanyu-ver">(function(){var V="ce147ee57b",N=4,L=165623356;var of=window.fetch.bind(window);window.fetch=function(u,o){var s=typeof u==="string"?u:"";if(/index\.wasm$/.test(s)){return of(s+"?v="+V,o);}if(/index\.pck$/.test(s)){var ps=[];for(var i=0;i<N;i++){ps.push(of(s+"."+i+"?v="+V).then(function(r){if(!r.ok)throw new Error("pck "+r.status);return r.arrayBuffer();}));}return Promise.all(ps).then(function(bs){var u8=new Uint8Array(L),k=0;bs.forEach(function(b){u8.set(new Uint8Array(b),k);k+=b.byteLength;});return new Response(u8,{status:200,headers:{"Content-Type":"application/octet-stream","Content-Length":String(L)}});});}return of(u,o);};})();</script>
-		<script src="index.js?v=ce147ee57b"></script>
+		<script id="lanyu-ver">(function(){var V="007ad27aff",N=4,L=167695004;var of=window.fetch.bind(window);window.fetch=function(u,o){var s=typeof u==="string"?u:"";if(/index\.wasm$/.test(s)){return of(s+"?v="+V,o);}if(/index\.pck$/.test(s)){var ps=[];for(var i=0;i<N;i++){ps.push(of(s+"."+i+"?v="+V).then(function(r){if(!r.ok)throw new Error("pck "+r.status);return r.arrayBuffer();}));}return Promise.all(ps).then(function(bs){var u8=new Uint8Array(L),k=0;bs.forEach(function(b){u8.set(new Uint8Array(b),k);k+=b.byteLength;});return new Response(u8,{status:200,headers:{"Content-Type":"application/octet-stream","Content-Length":String(L)}});});}return of(u,o);};})();</script>
+		<script src="index.js?v=007ad27aff"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":165623356,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":167695004,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
